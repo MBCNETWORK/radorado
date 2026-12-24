@@ -10,7 +10,7 @@
   },
   "scripts": {
     "start": "node server.js",
-    "build": "node tools/host-build.js",
+    "build": "node tools/check-site.js",
     "test": "node --test tools/site.test.js",
     "version:current": "node -p \"require('./package.json').version\"",
     "release:patch": "npm version patch --no-git-tag-version",

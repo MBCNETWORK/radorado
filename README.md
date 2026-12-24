@@ -29,7 +29,7 @@ npm run build
 npm test
 ```
 
-`npm run build` validates catalog data, page links, and source URLs. It checks the site files in a cleaned environment so a host such as GoDaddy can run the build. `npm test` runs the site tests.
+`npm run build` validates catalog data, page links, and source URLs. `npm test` runs the site tests. `node tools/validate.js` runs the same checks through the local credential gate.
 
 ## Package for GoDaddy Node.js Hosting
 
