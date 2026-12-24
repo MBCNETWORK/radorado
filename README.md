@@ -1,27 +1,49 @@
 # RadoRado
 
-Node.js site (v0.5.0) ready for GoDaddy Node.js Hosting.
+Node.js site (v0.5.0) for everything Matthew J. Alvarado makes: books, writing, art, photography, apps, videos, merch, music, and health projects.
 
-## Current status
-Core source files are in this repo:
-- `package.json`, `server.js`, `catalog.js`, `icons.js`
-- `public/mark.svg`, `public/discovery.js`
-- `tools/validate.js`
+The site is a small Node server with no runtime dependencies. It reads catalog data from `content/`, renders pages from `views.js`, and serves static files from `public/`.
 
-## Still needed
-The larger content files and media assets should be added from the original `RadoRado-v0.5.0.zip`:
-- `views.js`
-- `content/pages.json`, `content/work.json`, `content/destinations.json`
-- `public/app.js`, `public/style.css`
-- `public/media/` (webp images)
-- `public/fonts/` (woff2 fonts)
-- `public/grain.png`
-- remaining `tools/` files
+## Run locally
 
-## How to finish
-1. Unzip the original project on your computer.
-2. On this repo page, click **Add file → Upload files**.
-3. Drag the missing folders and files in.
-4. Commit.
+Requires Node.js 22 or newer.
 
-After that, connect the repo to GoDaddy Node.js Hosting (or zip-upload the same files).
+```bash
+npm start
+```
+
+The server listens on `http://127.0.0.1:3000` unless `PORT` is set. Open that address in a browser.
+
+Useful routes:
+
+- `/` home and work catalog
+- `/shop` shop links
+- `/about` about page
+- `/surprise` random work item
+- `/health` JSON health check
+
+## Check the project
+
+```bash
+npm run build
+npm test
+```
+
+`npm run build` validates catalog data, page links, and source URLs. `npm test` runs the site tests.
+
+## Package for GoDaddy Node.js Hosting
+
+```bash
+npm run package:godaddy
+```
+
+That command validates the project, runs tests, and writes an upload zip. Connect this repository to GoDaddy Node.js Hosting, or upload the packaged zip.
+
+## Project layout
+
+- `server.js` — HTTP server
+- `catalog.js` — catalog helpers and search index
+- `views.js` — HTML pages
+- `content/` — pages, work entries, and allowed destination URLs
+- `public/` — CSS, client JavaScript, fonts, and media
+- `tools/` — validation, tests, credential scan, and packaging

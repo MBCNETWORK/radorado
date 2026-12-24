@@ -1,0 +1,3466 @@
+{
+  "start-here": {
+    "path": "/p/start-here",
+    "title": "Start Here",
+    "blocks": [
+      {
+        "type": "figure",
+        "img": "art0",
+        "alt": "Colorful Procreate doodle by Matthew J. Alvarado",
+        "caption": "Art by Matthew J. Alvarado via @matt.alvarado.artist on Instagram",
+        "links": [
+          [
+            "Art",
+            "https://radoradoarts.substack.com/p/art"
+          ],
+          [
+            "Instagram",
+            "https://www.instagram.com/p/DA3Yk4JprH_/"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Welcome to RadoRado. This is where all of my work lives in one place."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "If you like stories",
+          ", start with Catholic Lore: saints, legends, miracles, and old traditions, told in the dark, where the light always wins. → "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "books8",
+        "title": "Catholic Lore",
+        "text": "Stories and traditions from Advent to Candlemas, plus eerie saint tales all year. A new story every week, free.",
+        "url": "https://catholiclore.substack.com"
+      },
+      {
+        "type": "p",
+        "parts": [
+          "If you like essays",
+          ", start with The Great American Novelty: grace, culture, and growing up in America through a Catholic worldview. → "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "The Great American Novelty",
+        "text": "Currently writing the Great American Novel, I share studies on grace, culture, and growing up and in America through a Catholic worldview.",
+        "url": "https://greatamericannovelty.substack.com"
+      },
+      {
+        "type": "p",
+        "parts": [
+          "If you like books",
+          ", see the Books page for Holy Chills and The Catholic Christmas Book."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "If you like to build",
+          ", see the Apps page for the tools I’ve made."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Browse the menu above to find Writing, Videos, Books, Apps, Shirts, Other Merch, Photography, Music, Health, and Links."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Subscribe free and I’ll send new releases from across all of it."
+        ]
+      }
+    ]
+  },
+  "socials": {
+    "path": "/p/socials",
+    "title": "Socials",
+    "blocks": [
+      {
+        "type": "figure",
+        "img": "art6",
+        "alt": "Great American Novelty cartoon",
+        "caption": "Art by Matthew J. Alvarado via @americanxnovelty on Instagram",
+        "links": [
+          [
+            "Instagram",
+            "https://www.instagram.com/p/DgBDYYwJgoC/"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Start here:",
+          " Pick the place you already scroll and follow me there. Want everything in one inbox instead? ",
+          [
+            "Subscribe free to RadoRado",
+            "https://radoradoarts.substack.com/subscribe"
+          ],
+          "."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Every place you can follow what I make, all in one list."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Instagram"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Art and the Great American Novelty look."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Great American Novelty, @americanxnovelty: ",
+          [
+            "Instagram ↗",
+            "https://www.instagram.com/americanxnovelty/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "My art, @matt.alvarado.artist: ",
+          [
+            "Instagram ↗",
+            "https://www.instagram.com/matt.alvarado.artist/"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "TikTok"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Short videos on faith, culture, and Catholic lore."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Great American Novelty: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@greatamericannovelty"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Mind and Body of Christ: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@mindandbodyofchrist"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Catholic Lore: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@catholiclore"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "YouTube"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Videos and Shorts, watch anytime."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Great American Novelty: ",
+          [
+            "YouTube ↗",
+            "https://www.youtube.com/@greatamericannovelty"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Catholic Lore: ",
+          [
+            "YouTube ↗",
+            "https://www.youtube.com/@catholiclorestories"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "X"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Futurist Acutis: ",
+          [
+            "X ↗",
+            "https://x.com/FuturistAcutis"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Mind and Body of Christ"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Mind, body, and faith."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Instagram: ",
+          [
+            "Instagram ↗",
+            "https://www.instagram.com/mind.and.body.of.christ/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Facebook: ",
+          [
+            "Facebook ↗",
+            "https://www.facebook.com/people/The-Mind-and-Body-of-Christ/61566607133312/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "TikTok: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@mindandbodyofchrist"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "X: ",
+          [
+            "X ↗",
+            "https://x.com/MiindBodyChrist"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Studio site: "
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Studio website ↗",
+            "https://www.mindandbodyofchrist.com/"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Photography"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Flickr: ",
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Shops"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Shirts, gifts, and guides."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Davenportlandia on Etsy (Great American Novelty, Futurist Acutis, and RadoRado merch): ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/Davenportlandia"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Mind and Body of Christ on Etsy (Catholic and Catholic Lore merch): ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/MindAndBodyOfChrist"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Cristero on Etsy (Rage Against the Bolsheviks shirts): ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/Cristero"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Gumroad: "
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Gumroad ↗",
+            "https://elicallahan.gumroad.com"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Substacks"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Read free, delivered to your inbox."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "RadoRado: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "RadoRado",
+        "text": "Everything I make in one place: stories, essays, books, apps, videos, shirts, and more, by Catholic author and builder Matthew J. Alvarado.",
+        "url": "https://radoradoarts.substack.com"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Catholic Lore: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "books8",
+        "title": "Catholic Lore",
+        "text": "Stories and traditions from Advent to Candlemas, plus eerie saint tales all year. A new story every week, free.",
+        "url": "https://catholiclore.substack.com"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Great American Novelty: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "The Great American Novelty",
+        "text": "Currently writing the Great American Novel, I share studies on grace, culture, and growing up and in America through a Catholic worldview.",
+        "url": "https://greatamericannovelty.substack.com"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The American Catholic: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials4",
+        "title": "The American Catholic",
+        "text": "Sharing the experience of being Catholic in America through the lens of testimony, fatherhood, politics, conspiracy theories, culture, theology and more. ",
+        "url": "https://theamerican.substack.com"
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "One inbox for all of it"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Subscribe free to RadoRado",
+            "https://radoradoarts.substack.com/subscribe"
+          ],
+          " and I’ll send new releases from across all of it."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "path": "/p/writing",
+    "title": "Writing",
+    "blocks": [
+      {
+        "type": "p",
+        "parts": [
+          "I write in a few places. Here’s where to find each one."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Catholic Lore"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Saints’ legends, miracles, and old traditions. Think a 1950s horror comic or a late-night TV anthology, except the stories come from centuries of Catholic tradition, and the darkness never gets the final word. A new story every week, free. → "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "books8",
+        "title": "Catholic Lore",
+        "text": "Stories and traditions from Advent to Candlemas, plus eerie saint tales all year. A new story every week, free.",
+        "url": "https://catholiclore.substack.com"
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Start with: - The Lantern in the Nave: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "books8",
+        "title": "The Lantern in the Nave",
+        "text": "A Note on the True Story: This tale is based on a dream Don Bosco recounted on May 1, 1865, and later preserved in the Salesian memoirs.",
+        "url": "https://catholiclore.substack.com/p/the-lantern-in-the-nave"
+      },
+      {
+        "type": "p",
+        "parts": [
+          " - The Immaculate Conception: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "books8",
+        "title": "The Immaculate Conception",
+        "text": "Before Mary held Jesus, before she traveled to Bethlehem, before the angel came to Nazareth, God had prepared her for the gift she would receive.",
+        "url": "https://catholiclore.substack.com/p/the-immaculate-conception"
+      },
+      {
+        "type": "p",
+        "parts": [
+          " - The Rosary at the Door: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "books8",
+        "title": "The Rosary at the Door",
+        "text": "The Night at Chi Omega",
+        "url": "https://catholiclore.substack.com/p/the-rosary-at-the-door"
+      },
+      {
+        "type": "p",
+        "parts": [
+          " - The Bellmaker’s Christmas: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "books8",
+        "title": "The Bellmaker’s Christmas",
+        "text": "For fifty years, Josef Albrecht had made bells.",
+        "url": "https://catholiclore.substack.com/p/the-bellmakers-christmas"
+      },
+      {
+        "type": "p",
+        "parts": [
+          " - Saint Lucy’s Light:"
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "books8",
+        "title": "Saint Lucy’s Light",
+        "text": "Lucy and her mother traveled to the tomb of Saint Agatha carrying a sorrow neither could leave at home.",
+        "url": "https://catholiclore.substack.com/p/saint-lucys-light"
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "The Great American Novelty"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Currently writing the Great American Novel. Studies on grace, culture, and growing up and in America through a Catholic worldview. → "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "The Great American Novelty",
+        "text": "Currently writing the Great American Novel, I share studies on grace, culture, and growing up and in America through a Catholic worldview.",
+        "url": "https://greatamericannovelty.substack.com"
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Start with: - The Great American Novel: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "The Great American Novel ",
+        "text": "I hear the horn of a boat",
+        "url": "https://greatamericannovelty.substack.com/p/the-great-american-novel"
+      },
+      {
+        "type": "p",
+        "parts": [
+          " - The American Renewal: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "The American Renewal",
+        "text": "America’s cultural collapse did not begin with technology.",
+        "url": "https://greatamericannovelty.substack.com/p/the-american-renewal-582"
+      },
+      {
+        "type": "p",
+        "parts": [
+          " - Is ADHD real????: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "Is ADHD real????",
+        "text": "ADHD medication was a game changer and a life saver for me, and in many ways still is.",
+        "url": "https://greatamericannovelty.substack.com/p/is-adhd-real"
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "The American Catholic"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "The experience of being Catholic in America through testimony, fatherhood, politics, culture, and theology. → "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials4",
+        "title": "The American Catholic",
+        "text": "Sharing the experience of being Catholic in America through the lens of testimony, fatherhood, politics, conspiracy theories, culture, theology and more. ",
+        "url": "https://theamerican.substack.com"
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Start with: - Welcome to The American: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials4",
+        "title": "Welcome to The American",
+        "text": "This is a space where I’ll share what it’s like to grow up and live as a Catholic in today’s America—a journey that’s shaped every part of who I am. From fatherhood and theology to politics, mental health, and even the allure of conspiracy theories, I’ll explore it all through the lens of faith and lived experience.",
+        "url": "https://theamerican.substack.com/p/welcome-to-the-american"
+      },
+      {
+        "type": "p",
+        "parts": [
+          " - Our Lady of the Rosary and the Battle That Saved the West: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials4",
+        "title": "Our Lady of the Rosary and the Battle That Saved the West",
+        "text": "Tomorrow, the Church celebrates the Feast of Our Lady of the Rosary — a day that began not in quiet contemplation, but in the roar of battle.",
+        "url": "https://theamerican.substack.com/p/our-lady-of-the-rosary-and-the-battle"
+      },
+      {
+        "type": "p",
+        "parts": [
+          " - What Benjamin Franklin and the Saints Agree On: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials4",
+        "title": "What Benjamin Franklin and the Saints Agree On",
+        "text": "Benjamin Franklin is remembered as an inventor, statesman, and wit. But hidden in his autobiography is something more radical: a system of virtue. Franklin crafted thirteen rules to shape his soul, a kind of Enlightenment-era “examen.”",
+        "url": "https://theamerican.substack.com/p/what-benjamin-franklin-and-the-saints"
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Cross-posts of new pieces from these newsletters will appear here on RadoRado."
+        ]
+      }
+    ]
+  },
+  "apps": {
+    "path": "/p/apps",
+    "title": "Apps",
+    "blocks": [
+      {
+        "type": "p",
+        "parts": [
+          "I build apps with AI: tools for prayer, reflection, and everyday life. Here are the ones you can use now, plus what’s coming."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "iOS"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "apps0",
+        "alt": "My Catholic Journal app icon",
+        "caption": "App icon via the App Store",
+        "links": [
+          [
+            "App Store",
+            "https://apps.apple.com/us/app/my-catholic-journal/id6760669666"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "My Catholic Journal"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Daily Prayer & Faith Growth. A Catholic prayer journal built on the Ignatian Examen and the morning and evening prayers of the Church (Lauds and Compline). Morning and evening reflections, the daily USCCB readings, the Rosary, the Divine Mercy Chaplet, litanies, and a habit tracker for Mass, Adoration, and Scripture. ",
+          [
+            "App Store ↗",
+            "https://apps.apple.com/us/app/my-catholic-journal/id6760669666"
+          ],
+          " - Developer: mind and body of Christ llc: ",
+          [
+            "App Store ↗",
+            "https://apps.apple.com/us/developer/mind-and-body-of-christ-llc/id1885618640"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "apps1",
+        "alt": "My Catholic Journal: gratitude screen",
+        "caption": "Screenshots via the App Store",
+        "links": [
+          [
+            "App Store",
+            "https://apps.apple.com/us/app/my-catholic-journal/id6760669666"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "apps2",
+        "alt": "My Catholic Journal: morning prayer screen",
+        "caption": "Screenshots via the App Store",
+        "links": [
+          [
+            "App Store",
+            "https://apps.apple.com/us/app/my-catholic-journal/id6760669666"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "apps3",
+        "alt": "My Catholic Journal: evening examen screen",
+        "caption": "Screenshots via the App Store",
+        "links": [
+          [
+            "App Store",
+            "https://apps.apple.com/us/app/my-catholic-journal/id6760669666"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Web"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Web apps are on the way. Check back soon."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Coming soon"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "New apps are in the works. Subscribe to hear when they launch."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Built something with me, or want a feature? Reply or leave a comment."
+        ]
+      }
+    ]
+  },
+  "books": {
+    "path": "/p/books",
+    "title": "Books",
+    "blocks": [
+      {
+        "type": "p",
+        "parts": [
+          "Start here:",
+          " ",
+          [
+            "Get The Catholic Christmas Book in hardcover on Amazon",
+            "https://www.amazon.com/dp/B0HNTFSS6M"
+          ],
+          ", the best one for gifts. Want it now? ",
+          [
+            "Read it on Kindle",
+            "https://www.amazon.com/dp/B0HMPMR1C7"
+          ],
+          "."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Books I’ve written, edited, and gathered, published through Mind and Body of Christ. Find the one that fits you:"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Want eerie wonder where grace always wins? Holy Chills."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Want one story to read each night? The Catholic Christmas Book."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Want old lore from a scholar’s desk? The Phantom World (Annotated)."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Want a five-minute daily habit? My Catholic Journal."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Want guides you can start today? The Gumroad guides at the bottom."
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "books0",
+        "alt": "Holy Chills cover",
+        "caption": "Cover via Amazon",
+        "links": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0FYDMPHTR"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Holy Chills: Supernatural Stories To Tell In The Dark"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Thirty tales built on Catholic legends, miracles, and mysteries of faith. Eerie wonder with the light of Christian hope, and grace always wins. For older kids, teens, and families."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Paperback: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0FYDMPHTR"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Kindle: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0FYCVG4VP"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "books1",
+        "alt": "The Catholic Christmas Book cover",
+        "caption": "Cover via Amazon",
+        "links": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0HMPLKX7G"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "The Catholic Christmas Book: Stories and Traditions from Advent to Candlemas"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Forty-nine stories and traditions, one to read each night from Advent to Candlemas."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Paperback: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0HMPLKX7G"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Hardcover (best for gifts): ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0HNTFSS6M"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Kindle: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0HMPMR1C7"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "books2",
+        "alt": "The Phantom World (Annotated) cover",
+        "caption": "Cover via Amazon",
+        "links": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0HM11VLLT"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "The Phantom World (Annotated)"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "By Dom Augustin Calmet, edited by me. An eighteenth-century Benedictine scholar weighs reports of spirits, apparitions, and vampires. For adult readers of strange old lore."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0HM11VLLT"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "books3",
+        "alt": "My Catholic Journal cover",
+        "caption": "Cover via Amazon",
+        "links": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0DN9YKH43"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "My Catholic Journal"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "A structured daily journal for Catholic prayer and self-examination. Begin with five minutes."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Hardcover: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/Catholic-Journal-Mr-Matthew-Alvarado/dp/B0DN9YKH43"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Also as an iOS app: ",
+          [
+            "App Store ↗",
+            "https://apps.apple.com/us/app/my-catholic-journal/id6760669666"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "books4",
+        "alt": "How to Survive Communism cover",
+        "caption": "Cover via Amazon",
+        "links": [
+          [
+            "Amazon",
+            "https://www.amazon.com/dp/B0HMG8BS31"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "How to Survive Communism"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "A Catholic critique of communism paired with practical guidance for families preparing for hard times: pantry, skills, warmth, security, budgeting, and community."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Paperback: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0HMG8BS31"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Guides on Gumroad"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "books5",
+        "alt": "The Way in 30 Days cover",
+        "caption": "Cover via Gumroad",
+        "links": [
+          [
+            "Gumroad",
+            "https://elicallahan.gumroad.com/l/thewayin30"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "The Way in 30 Days"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "A 30-day Catholic rule of life for men who want prayer, discipline, marriage, fatherhood, and work ordered toward Christ."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Gumroad ↗",
+            "https://elicallahan.gumroad.com/l/thewayin30"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "books6",
+        "alt": "No Excuses. No Surprises. cover",
+        "caption": "Cover via Gumroad",
+        "links": [
+          [
+            "Gumroad",
+            "https://elicallahan.gumroad.com/l/no-excuses-no-surprises"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "No Excuses. No Surprises. 50 Rules for Winning as a Project Manager"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Clear ownership, real dates, and controlled scope, not new software."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Gumroad ↗",
+            "https://elicallahan.gumroad.com/l/no-excuses-no-surprises"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "books7",
+        "alt": "The Art of Corporate War cover",
+        "caption": "Cover via Gumroad",
+        "links": [
+          [
+            "Gumroad",
+            "https://elicallahan.gumroad.com/l/artofcorporatewar"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "The Art Of Corporate War: 50 Rules for Winning Office Politics Without Starting a Slack War"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Gumroad ↗",
+            "https://elicallahan.gumroad.com/l/artofcorporatewar"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Never miss a release"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Read stories free every week at Catholic Lore: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "books8",
+        "title": "Catholic Lore",
+        "text": "Stories and traditions from Advent to Candlemas, plus eerie saint tales all year. A new story every week, free.",
+        "url": "https://catholiclore.substack.com"
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Subscribe free to RadoRado",
+            "https://radoradoarts.substack.com/subscribe"
+          ],
+          " and I’ll tell you when a new book, app, or shirt shows up."
+        ]
+      }
+    ]
+  },
+  "shirts": {
+    "path": "/p/shirts",
+    "title": "Shirts",
+    "blocks": [
+      {
+        "type": "p",
+        "parts": [
+          "Start here:",
+          " ",
+          [
+            "Shop the Saint Benedict Medal T-Shirt",
+            "https://www.etsy.com/listing/4509205318/saint-benedict-medal-t-shirt-monastic"
+          ],
+          ", or ",
+          [
+            "give the Mary Christ Mass Sweatshirt",
+            "https://www.etsy.com/listing/4509205086/mary-christ-mass-sweatshirt-catholic"
+          ],
+          " to someone who never misses Mass."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Shirts and sweatshirts from my three Etsy shops. Each shop carries a different line, so pick the one that sounds like you:"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Love Catholic gear with a wink? Mind and Body of Christ."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Love Americana, art, and future-minded designs? Davenportlandia."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Love a bold stand against the Bolsheviks? Cristero."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "My shops"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Davenportlandia",
+          ": Great American Novelty, Futurist Acutis, and RadoRado shirts. ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/Davenportlandia"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "other-merch0",
+        "alt": "Davenportlandia Etsy shop icon",
+        "caption": "via Etsy",
+        "links": [
+          [
+            "Etsy",
+            "https://www.etsy.com/shop/Davenportlandia"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "shirts1",
+        "alt": "Rage Against the Bolsheviks shirt",
+        "caption": "via Etsy",
+        "links": [
+          [
+            "Etsy",
+            "https://www.etsy.com/listing/4486455916"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Mind and Body of Christ",
+          ": Catholic and Catholic Lore shirts and sweatshirts. ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/MindAndBodyOfChrist"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Cristero",
+          ": Rage Against the Bolsheviks shirts. ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/Cristero"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Featured from Mind and Body of Christ"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "shirts2",
+        "alt": "Saint Benedict medal shirt",
+        "caption": "via Etsy",
+        "links": [
+          [
+            "Etsy",
+            "https://www.etsy.com/listing/4509205318"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Saint Benedict Medal T-Shirt"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "The monastic seal in gold on black: Saint Benedict with his staff and the Rule, and the words of the medal around him. Ora et labora. Pray and work. ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/listing/4509205318/saint-benedict-medal-t-shirt-monastic"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "shirts3",
+        "alt": "Mary Christ Mass crewneck",
+        "caption": "via Etsy",
+        "links": [
+          [
+            "Etsy",
+            "https://www.etsy.com/listing/4509205086"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Mary Christ Mass Sweatshirt"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "A warm crewneck with a pun that makes people look twice. A gift for a godparent, a parish friend, or the family member who never misses Mass. ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/listing/4509205086/mary-christ-mass-sweatshirt-catholic"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Looking for mugs, stickers, and gifts? See the Other Merch page."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Get new designs first"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Subscribe free to RadoRado",
+            "https://radoradoarts.substack.com/subscribe"
+          ],
+          " and I’ll tell you when new shirts and gifts go up."
+        ]
+      }
+    ]
+  },
+  "other-merch": {
+    "path": "/p/other-merch",
+    "title": "Other Merch",
+    "blocks": [
+      {
+        "type": "p",
+        "parts": [
+          "Start here:",
+          " ",
+          [
+            "Browse the Mind and Body of Christ shop on Etsy",
+            "https://www.etsy.com/shop/MindAndBodyOfChrist"
+          ],
+          " for Catholic and Catholic Lore gifts."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Gifts and goods beyond shirts, from my Etsy shops. Not sure where to look? Gifts with a Catholic angle are at Mind and Body of Christ, Americana and art-minded goods are at Davenportlandia, and Cristero has the Rage Against the Bolsheviks gear."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "My shops"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Davenportlandia",
+          ": Great American Novelty, Futurist Acutis, and RadoRado merch. ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/Davenportlandia"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "other-merch0",
+        "alt": "Davenportlandia Etsy shop icon",
+        "caption": "via Etsy",
+        "links": [
+          [
+            "Etsy",
+            "https://www.etsy.com/shop/Davenportlandia"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art11",
+        "alt": "Davenportlandia sketch",
+        "caption": "Art by Matthew J. Alvarado via @americanxnovelty on Instagram ()",
+        "links": [
+          [
+            "Etsy",
+            "https://www.etsy.com/shop/Davenportlandia"
+          ],
+          [
+            "Instagram",
+            "https://www.instagram.com/reel/DBbZoRquQGG/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "other-merch2",
+        "alt": "Great American Novelty",
+        "caption": "Great American Novelty logo (own)",
+        "links": [
+          [
+            "Etsy",
+            "https://www.etsy.com/shop/Davenportlandia"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Mind and Body of Christ",
+          ": Catholic and Catholic Lore gifts. ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/MindAndBodyOfChrist"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "other-merch3",
+        "alt": "Catholic Lore",
+        "caption": "Catholic Lore logo (own)",
+        "links": [
+          [
+            "Etsy",
+            "https://www.etsy.com/shop/MindAndBodyOfChrist"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Cristero",
+          ": Rage Against the Bolsheviks gear. ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/Cristero"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Looking for shirts? See the Shirts page. Want a gift that gets read aloud? See the Books page for The Catholic Christmas Book and Holy Chills."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Get new gifts first"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Subscribe free to RadoRado",
+            "https://radoradoarts.substack.com/subscribe"
+          ],
+          " and I’ll tell you when something new goes up."
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "path": "/p/videos",
+    "title": "Videos",
+    "blocks": [
+      {
+        "type": "p",
+        "parts": [
+          "Narrated saint stories, shorts, and reels."
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "videos0",
+        "alt": "Catholic Lore YouTube channel",
+        "caption": "Channel art via YouTube",
+        "links": [
+          [
+            "YouTube",
+            "https://www.youtube.com/@catholiclorestories"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Catholic Lore on YouTube"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Eerie, wondrous tales from Catholic lore: saints, legends, miracles, and the things that ring in the bell tower after midnight. → ",
+          [
+            "YouTube ↗",
+            "https://www.youtube.com/@catholiclorestories"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Saint Lucy’s Light: "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "yt0",
+        "title": "Saint Lucy’s Light",
+        "url": "https://www.youtube.com/watch?v=orllIxRSlrc",
+        "embed": "https://www.youtube-nocookie.com/embed/orllIxRSlrc?rel=0&autoplay=0&showinfo=0&enablejsapi=0"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Immaculate Conception: "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "yt1",
+        "title": "The Immaculate Conception",
+        "url": "https://www.youtube.com/watch?v=YyZoACv0Dus",
+        "embed": "https://www.youtube-nocookie.com/embed/YyZoACv0Dus?rel=0&autoplay=0&showinfo=0&enablejsapi=0"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Saint Ambrose and the Singing Church: "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "yt2",
+        "title": "Saint Ambrose and the Singing Church",
+        "url": "https://www.youtube.com/watch?v=X55dWib4ZmI",
+        "embed": "https://www.youtube-nocookie.com/embed/X55dWib4ZmI?rel=0&autoplay=0&showinfo=0&enablejsapi=0"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Our Lady of Loreto: The House That Crossed the Sea: "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "yt3",
+        "title": "Our Lady of Loreto: The House That Crossed the Sea",
+        "url": "https://www.youtube.com/watch?v=WG00GXwT4C8",
+        "embed": "https://www.youtube-nocookie.com/embed/WG00GXwT4C8?rel=0&autoplay=0&showinfo=0&enablejsapi=0"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Saint Juan Diego and the Roses of Guadalupe: "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "yt4",
+        "title": "Saint Juan Diego and the Roses of Guadalupe",
+        "url": "https://www.youtube.com/watch?v=KVb80mSIhE0",
+        "embed": "https://www.youtube-nocookie.com/embed/KVb80mSIhE0?rel=0&autoplay=0&showinfo=0&enablejsapi=0"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Holy Chills: Keep a light on: "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "yt5",
+        "title": "Holy Chills: Keep a light on",
+        "url": "https://www.youtube.com/watch?v=nK7wd9avZmE",
+        "embed": "https://www.youtube-nocookie.com/embed/nK7wd9avZmE?rel=0&autoplay=0&showinfo=0&enablejsapi=0"
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "The Great American Novelty on YouTube"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "→ ",
+          [
+            "YouTube ↗",
+            "https://www.youtube.com/@greatamericannovelty"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Day Vienna Was Saved!: "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "yt6",
+        "title": "The Day Vienna Was Saved!",
+        "url": "https://www.youtube.com/watch?v=42LRrBTVkdU",
+        "embed": "https://www.youtube-nocookie.com/embed/42LRrBTVkdU?rel=0&autoplay=0&showinfo=0&enablejsapi=0"
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "TikTok"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Great American Novelty: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@greatamericannovelty"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Mind and Body of Christ: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@mindandbodyofchrist"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Catholic Lore: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@catholiclore"
+          ]
+        ]
+      }
+    ]
+  },
+  "photography": {
+    "path": "/p/photography",
+    "title": "Photography",
+    "blocks": [
+      {
+        "type": "p",
+        "parts": [
+          "Photography from my life and travels."
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "photography0",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Sunset over the arched bridge"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/53232682766/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "photography1",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Downtown Seattle"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/15599988001/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "photography2",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Multnomah Falls, Portland"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/15599921101/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "about0",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Stained glass: Saint James and Saint John"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/14990722813/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "links0",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Chicago’s Navy Pier at night from Lake Michigan"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/45060497341/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "photography5",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "The Statue of Liberty"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/15422889669/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "photography6",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Stone church with a tall spire"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/52429931492/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "photography7",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Glass skywalk through downtown"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/54114915745/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "photography8",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Downtown Chicago, Trump Tower and more from the Chicago river"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/44340925074/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "photography9",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Beach at dusk"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/15609370985/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "photography10",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Suspension bridge and city skyline"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/15422610979/"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "photography11",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Church steeple against a fiery sunset"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Flickr ↗",
+            "https://www.flickr.com/photos/matthewalvaradophotography/15585882286/"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "See all my photos on ",
+          [
+            "Flickr",
+            "https://www.flickr.com/photos/matthewalvaradophotography/"
+          ],
+          "."
+        ]
+      }
+    ]
+  },
+  "art": {
+    "path": "/p/art",
+    "title": "Art",
+    "blocks": [
+      {
+        "type": "p",
+        "parts": [
+          "Drawings, paintings, digital art, comics, and visual poetry from my Instagram accounts."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "From @matt.alvarado.artist"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Happy Tuesday! Made with @procreate, what a fun tool!"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art0",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@matt.alvarado.artist",
+            "https://www.instagram.com/p/DA3Yk4JprH_/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "#DigitalArt #PopArt #GlitchArt #ChicagoArt #CanYouFeelIt #HouseMusic #ArtReel"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art1",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@matt.alvarado.artist",
+            "https://www.instagram.com/reel/DBBjtevpYAw/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "This abstract piece reimagines the Catholic Mass, blending traditional symbols with vibrant, modern forms to evoke the sacred and communal. The subject only sees the Eucharist as all details no longer exist."
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art2",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@matt.alvarado.artist",
+            "https://www.instagram.com/p/DBOU_cqJShA/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "I saw this recently hanging on a hotel wall in the Midwest. It looked easy, sloppy, and hurried. But I liked it... I had to try the same style in Procreate for myself!"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art3",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@matt.alvarado.artist",
+            "https://www.instagram.com/reel/DBj7o5zJ2-o/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Newspaper blackout poetry thanks to the latest issue of @rivercitiesreader and @392caffe. Great latte!"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art4",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@matt.alvarado.artist",
+            "https://www.instagram.com/p/DB10g30J0mY/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "“I Am Free Today”, a newspaper blackout poem inspired by the ongoing fight for truth and freedom."
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art5",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@matt.alvarado.artist",
+            "https://www.instagram.com/reel/DA2J_8vpIlr/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "From @americanxnovelty"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Tinfoil Teddy K. asking the real questions #comics."
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art6",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@americanxnovelty",
+            "https://www.instagram.com/p/DgBDYYwJgoC/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Office Poems #2"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art7",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@americanxnovelty",
+            "https://www.instagram.com/p/DdoYVr_xvQb/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "The latest issue of Archie put’s Archie in Hell. What the hell @archiecomics. What did he ever do to you?? Save Archie!!!"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art8",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@americanxnovelty",
+            "https://www.instagram.com/p/Ddo5i0Pxdlx/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "A love note."
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art9",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@americanxnovelty",
+            "https://www.instagram.com/reel/DeF_f-Bx6p0/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Reaching the state of Purrfection’"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art10",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@americanxnovelty",
+            "https://www.instagram.com/p/DfkjUPWJNmS/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Art by @matt.alvarado.artist. The Sky Bridge, Blackhawk Statue, Kone Cube, That one bank in Downtown Davenport, Quad Cities (Davenportlandia). Enjoy!"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "art11",
+        "alt": "",
+        "caption": "",
+        "links": []
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Source: ",
+          [
+            "@americanxnovelty",
+            "https://www.instagram.com/reel/DBbZoRquQGG/"
+          ],
+          " on Instagram"
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "More Art"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "@matt.alvarado.artist on Instagram: ",
+          [
+            "Instagram ↗",
+            "https://www.instagram.com/matt.alvarado.artist/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "@americanxnovelty on Instagram: ",
+          [
+            "Instagram ↗",
+            "https://www.instagram.com/americanxnovelty/"
+          ]
+        ]
+      }
+    ]
+  },
+  "music": {
+    "path": "/p/music",
+    "title": "Music",
+    "blocks": [
+      {
+        "type": "figure",
+        "img": "art7",
+        "alt": "Hand-drawn boombox with lyrics",
+        "caption": "Art by Matthew J. Alvarado via @americanxnovelty on Instagram",
+        "links": [
+          [
+            "Instagram",
+            "https://www.instagram.com/p/DdoYVr_xvQb/"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Music I make and music that moves me."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Tracks and playlists are coming soon. Subscribe to hear them first."
+        ]
+      }
+    ]
+  },
+  "health": {
+    "path": "/p/health",
+    "title": "Health",
+    "blocks": [
+      {
+        "type": "p",
+        "parts": [
+          "Strengthening body and mind in service to Christ and His world."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "I believe the body matters and the mind can be formed. Strength, rightly ordered, is a form of service to God and neighbor. Here you’ll find tools and practices for prayer, discipline, and mental fitness rooted in the Catholic tradition."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Mind and Body of Christ: Start Here"
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "apps0",
+        "alt": "My Catholic Journal app icon",
+        "caption": "App icon via the App Store",
+        "links": [
+          [
+            "App Store",
+            "https://apps.apple.com/us/app/my-catholic-journal/id6760669666"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "My Catholic Journal"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "A gratitude and prayer journal from Mind and Body of Christ. Five minutes in the morning and five at night: three gratitudes to God, an examination of conscience, and tomorrow’s resolutions, built on the Ignatian Examen and the morning and evening prayer of the Church."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "iOS app (daily prayer, the Ignatian Examen, habit tracker, and private offline journaling): ",
+          [
+            "App Store ↗",
+            "https://apps.apple.com/us/app/my-catholic-journal/id6760669666"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Paper journal: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0DN9YKH43"
+          ]
+        ]
+      },
+      {
+        "type": "figure",
+        "img": "books5",
+        "alt": "The Way in 30 Days cover",
+        "caption": "Cover via Gumroad",
+        "links": [
+          [
+            "Gumroad",
+            "https://elicallahan.gumroad.com/l/thewayin30"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "The Way in 30 Days"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "A 30-day Catholic rule of life for men who want prayer, discipline, marriage, fatherhood, and work ordered toward Christ. - ",
+          [
+            "Gumroad ↗",
+            "https://elicallahan.gumroad.com/l/thewayin30"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Follow Mind and Body of Christ"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Practical daily answers for Catholic men: prayer, discipline, fasting, temper, work, and family."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Studio site: "
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Studio website ↗",
+            "https://www.mindandbodyofchrist.com/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Facebook, The Mind and Body of Christ: ",
+          [
+            "Facebook ↗",
+            "https://www.facebook.com/people/The-Mind-and-Body-of-Christ/61566607133312/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Instagram, @mind.and.body.of.christ: ",
+          [
+            "Instagram ↗",
+            "https://www.instagram.com/mind.and.body.of.christ/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "TikTok, @mindandbodyofchrist: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@mindandbodyofchrist"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "X, @MiindBodyChrist: ",
+          [
+            "X ↗",
+            "https://x.com/MiindBodyChrist"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Health, Discipline, and Prayer from Mind and Body of Christ"
+        ]
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Fasting and the body"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "How do I use fasting without becoming extreme? Pair Friday abstinence with one hidden act of service (TikTok): "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "tt0",
+        "title": "How do I use fasting without becoming extreme? Pair Friday abstinence with one hidden act of service (TikTok)",
+        "url": "https://www.tiktok.com/@mindandbodyofchrist/video/7715997308281720077",
+        "embed": "https://www.tiktok.com/player/v1/7715997308281720077"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Saint Nicholas: Charge the phone outside the bedroom tonight (TikTok): "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "tt1",
+        "title": "Saint Nicholas: Charge the phone outside the bedroom tonight (TikTok)",
+        "url": "https://www.tiktok.com/@mindandbodyofchrist/video/7716368352666455327",
+        "embed": "https://www.tiktok.com/player/v1/7716368352666455327"
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Temper, patience, and mental fitness"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "How can I control my temper? Practice one sentence: I need ten minutes before we continue (TikTok): "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "tt2",
+        "title": "How can I control my temper? Practice one sentence: I need ten minutes before we continue (TikTok)",
+        "url": "https://www.tiktok.com/@mindandbodyofchrist/video/7717481594906316045",
+        "embed": "https://www.tiktok.com/player/v1/7717481594906316045"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "How can I control my temper? Notice the bodily warning, lower your voice, and return when charity and reason are back in command (Instagram): ",
+          [
+            "Instagram ↗",
+            "https://www.instagram.com/mind.and.body.of.christ/reel/Dgv0ce6hduY/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "How do I become less reactive? Create space between stimulus and response (Instagram): ",
+          [
+            "Instagram ↗",
+            "https://www.instagram.com/mind.and.body.of.christ/p/DgyZdZfFchD/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "What is the fastest way to stop procrastinating? Open the file, make the call, or put on the shoes now (TikTok): "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "tt3",
+        "title": "What is the fastest way to stop procrastinating? Open the file, make the call, or put on the shoes now (TikTok)",
+        "url": "https://www.tiktok.com/@mindandbodyofchrist/video/7714884043648535822",
+        "embed": "https://www.tiktok.com/player/v1/7714884043648535822"
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Work and boundaries"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "How do I deal with a difficult boss as a Catholic? Write the problem in neutral language before deciding your next step (TikTok): "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "tt1",
+        "title": "How do I deal with a difficult boss as a Catholic? Write the problem in neutral language before deciding your next step (TikTok)",
+        "url": "https://www.tiktok.com/@mindandbodyofchrist/video/7716739452814494990",
+        "embed": "https://www.tiktok.com/player/v1/7716739452814494990"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "How can a Catholic survive office politics without becoming passive? Write down the one boundary your workday needs (TikTok): "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "tt1",
+        "title": "How can a Catholic survive office politics without becoming passive? Write down the one boundary your workday needs (TikTok)",
+        "url": "https://www.tiktok.com/@mindandbodyofchrist/video/7714141916132035854",
+        "embed": "https://www.tiktok.com/player/v1/7714141916132035854"
+      },
+      {
+        "type": "h3",
+        "parts": [
+          "Prayer routines and coming back"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Do distractions make my prayer worthless? Keep paper nearby and park urgent thoughts instead of chasing them (TikTok): "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "tt6",
+        "title": "Do distractions make my prayer worthless? Keep paper nearby and park urgent thoughts instead of chasing them (TikTok)",
+        "url": "https://www.tiktok.com/@mindandbodyofchrist/video/7713399678024305934",
+        "embed": "https://www.tiktok.com/player/v1/7713399678024305934"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "First Sunday of Advent: Read Sunday’s Gospel on Saturday night (TikTok): "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "tt7",
+        "title": "First Sunday of Advent: Read Sunday’s Gospel on Saturday night (TikTok)",
+        "url": "https://www.tiktok.com/@mindandbodyofchrist/video/7713770743586229518",
+        "embed": "https://www.tiktok.com/player/v1/7713770743586229518"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Immaculate Conception: Set a two-minute nightly alarm called Examine and Repair (Instagram): ",
+          [
+            "Instagram ↗",
+            "https://www.instagram.com/mind.and.body.of.christ/p/DgtPqzTIVxd/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "How do I begin again after months away from the faith? Find the next confession time and put it on your calendar (TikTok): "
+        ]
+      },
+      {
+        "type": "video",
+        "img": "tt8",
+        "title": "How do I begin again after months away from the faith? Find the next confession time and put it on your calendar (TikTok)",
+        "url": "https://www.tiktok.com/@mindandbodyofchrist/video/7715626181877337357",
+        "embed": "https://www.tiktok.com/player/v1/7715626181877337357"
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Essays"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Is ADHD real???? (The Great American Novelty): "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "Is ADHD real????",
+        "text": "ADHD medication was a game changer and a life saver for me, and in many ways still is.",
+        "url": "https://greatamericannovelty.substack.com/p/is-adhd-real"
+      },
+      {
+        "type": "p",
+        "parts": [
+          "More on workouts, fasting, routines, and mental fitness is coming soon."
+        ]
+      }
+    ]
+  },
+  "links": {
+    "path": "/p/links",
+    "title": "Links",
+    "blocks": [
+      {
+        "type": "figure",
+        "img": "links0",
+        "alt": "Navy Pier at night",
+        "caption": "Photo by Matthew J. Alvarado, via Flickr",
+        "links": [
+          [
+            "Flickr",
+            "https://www.flickr.com/photos/matthewalvaradophotography/45060497341/"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Start here:",
+          " ",
+          [
+            "Subscribe free to RadoRado",
+            "https://radoradoarts.substack.com/subscribe"
+          ],
+          " to get every new release in one place. Or jump straight to ",
+          [
+            "free weekly stories at Catholic Lore",
+            "https://catholiclore.substack.com/"
+          ],
+          " or ",
+          [
+            "my books on Amazon",
+            "https://www.amazon.com/dp/B0HMPLKX7G"
+          ],
+          "."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Everything in one place. Free to read first, then books, apps, and shirts when you want more."
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Read free: Substacks"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "RadoRado (this hub): "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "RadoRado",
+        "text": "Everything I make in one place: stories, essays, books, apps, videos, shirts, and more, by Catholic author and builder Matthew J. Alvarado.",
+        "url": "https://radoradoarts.substack.com"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Catholic Lore (saints’ legends, miracles, and old traditions): "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "books8",
+        "title": "Catholic Lore",
+        "text": "Stories and traditions from Advent to Candlemas, plus eerie saint tales all year. A new story every week, free.",
+        "url": "https://catholiclore.substack.com"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Great American Novelty (grace, culture, and growing up in America): "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "The Great American Novelty",
+        "text": "Currently writing the Great American Novel, I share studies on grace, culture, and growing up and in America through a Catholic worldview.",
+        "url": "https://greatamericannovelty.substack.com"
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The American Catholic: "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials4",
+        "title": "The American Catholic",
+        "text": "Sharing the experience of being Catholic in America through the lens of testimony, fatherhood, politics, conspiracy theories, culture, theology and more. ",
+        "url": "https://theamerican.substack.com"
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Watch and follow: Social"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Instagram: @americanxnovelty: ",
+          [
+            "Instagram ↗",
+            "https://www.instagram.com/americanxnovelty/"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "TikTok: The Great American Novelty: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@greatamericannovelty"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "TikTok: Mind and Body of Christ: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@mindandbodyofchrist"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "TikTok: Catholic Lore: ",
+          [
+            "TikTok ↗",
+            "https://www.tiktok.com/@catholiclore"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "YouTube: Catholic Lore: ",
+          [
+            "YouTube ↗",
+            "https://www.youtube.com/@catholiclorestories"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "YouTube: The Great American Novelty: ",
+          [
+            "YouTube ↗",
+            "https://www.youtube.com/@greatamericannovelty"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "X: Futurist Acutis: ",
+          [
+            "X ↗",
+            "https://x.com/FuturistAcutis"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Read and learn: Books"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Holy Chills: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0FYDMPHTR"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Catholic Christmas Book: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0HMPLKX7G"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Phantom World (Annotated): ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0HM11VLLT"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "How to Survive Communism: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/dp/B0HMG8BS31"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Way in 30 Days (Gumroad): ",
+          [
+            "Gumroad ↗",
+            "https://elicallahan.gumroad.com/l/thewayin30"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "No Excuses. No Surprises. (Gumroad): ",
+          [
+            "Gumroad ↗",
+            "https://elicallahan.gumroad.com/l/no-excuses-no-surprises"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "The Art Of Corporate War (Gumroad): ",
+          [
+            "Gumroad ↗",
+            "https://elicallahan.gumroad.com/l/artofcorporatewar"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "My Catholic Journal: ",
+          [
+            "Amazon ↗",
+            "https://www.amazon.com/Catholic-Journal-Mr-Matthew-Alvarado/dp/B0DN9YKH43"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Try: Apps"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "My Catholic Journal (iOS): ",
+          [
+            "App Store ↗",
+            "https://apps.apple.com/us/app/my-catholic-journal/id6760669666"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Wear and gift: Shop & Studio"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Davenportlandia on Etsy (Great American Novelty, Futurist Acutis, RadoRado merch): ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/Davenportlandia"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Mind and Body of Christ on Etsy (Catholic and Catholic Lore merch): ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/MindAndBodyOfChrist"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Cristero on Etsy (Rage Against the Bolsheviks shirts): ",
+          [
+            "Etsy ↗",
+            "https://www.etsy.com/shop/Cristero"
+          ]
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Mind and Body of Christ studio: "
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Studio website ↗",
+            "https://www.mindandbodyofchrist.com/"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "parts": [
+          "Stay in the loop"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Subscribe free to RadoRado",
+            "https://radoradoarts.substack.com/subscribe"
+          ],
+          " and I’ll send new releases from across all of it."
+        ]
+      }
+    ]
+  },
+  "future-and-ai": {
+    "path": "/p/future-and-ai",
+    "title": "Future & AI",
+    "blocks": [
+      {
+        "type": "figure",
+        "img": "art1",
+        "alt": "Glitch-art cityscape",
+        "caption": "Art by Matthew J. Alvarado via @matt.alvarado.artist on Instagram",
+        "links": [
+          [
+            "Instagram",
+            "https://www.instagram.com/reel/DBBjtevpYAw/"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "I build with AI, and I’m optimistic about where it’s headed: tools that give people more time to create, pray, and be with the people they love, used with care for human dignity."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Follow along on X at Futurist Acutis: ",
+          [
+            "X ↗",
+            "https://x.com/FuturistAcutis"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Related reading: - The American Renewal: Machines can not create. (The Great American Novelty): "
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "The American Renewal",
+        "text": "America’s cultural collapse did not begin with technology.",
+        "url": "https://greatamericannovelty.substack.com/p/the-american-renewal"
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Notes on the apps I’m building, AI workflows, and what I’m learning are coming soon."
+        ]
+      }
+    ]
+  },
+  "welcome": {
+    "path": "/p/start-here-welcome-to-radorado",
+    "title": "Start Here: Welcome to RadoRado",
+    "blocks": [
+      {
+        "type": "figure",
+        "img": "logo_url_wide",
+        "alt": "RADORADO by Matthew J. Alvarado",
+        "caption": "Wordmark by RadoRado (own)",
+        "links": [
+          [
+            "Substack",
+            "https://radoradoarts.substack.com"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "For a long time my work has lived all over the place. The saints’ legends go to ",
+          [
+            "Catholic Lore",
+            "https://catholiclore.substack.com/"
+          ],
+          ". The essays go to ",
+          [
+            "The Great American Novelty",
+            "https://greatamericannovelty.substack.com/"
+          ],
+          ". The books sit on Amazon, the shirts sit on Etsy, the app sits in the App Store. Each piece is fine on its own. But if someone wanted to find all of it, they’d have to go looking."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "So I made RadoRado. This is the permanent headquarters for everything I make."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Austin Kleon wrote a little book called ",
+          "Show Your Work!",
+          " It’s full of simple advice that stuck with me. Share something small every day. Show your process, not just the finished product. Teach what you learn along the way. Open up your cabinet of curiosities and let people see the strange, interesting things that caught your eye."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "That last one sounds a lot like how I already work. Catholic Lore is basically a cabinet of curiosities: old saints’ legends, miracles, and traditions that most people have never heard of. I like collecting things like that and putting them out where other people can find them."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Kleon’s bigger point is that you don’t have to wait until something is polished and perfect. The drafts, the false starts, and the lessons learned are worth sharing too. Most of what I build now, I build with AI, and I’m still learning as I go. I’d rather show you the workshop than only the finished shelf."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Here’s what lives here:"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Writing",
+            "https://radoradoarts.substack.com/p/writing"
+          ],
+          ": essays and stories from Catholic Lore, The Great American Novelty, and anywhere else I write."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Books",
+            "https://radoradoarts.substack.com/p/books"
+          ],
+          ": including ",
+          "Holy Chills: Supernatural Stories To Tell In The Dark",
+          " and ",
+          "The Catholic Christmas Book",
+          "."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Apps",
+            "https://radoradoarts.substack.com/p/apps"
+          ],
+          ": the web and iOS apps I build, like My Catholic Journal, a gratitude journal for iPhone."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Videos",
+            "https://radoradoarts.substack.com/p/videos"
+          ],
+          ": my channels and videos in one place."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Shirts",
+            "https://radoradoarts.substack.com/p/shirts"
+          ],
+          " and ",
+          [
+            "Other Merch",
+            "https://radoradoarts.substack.com/p/other-merch"
+          ],
+          ": my Etsy shops."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Photography",
+            "https://radoradoarts.substack.com/p/photography"
+          ],
+          ": a selection of my favorite shots."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Music",
+            "https://radoradoarts.substack.com/p/music"
+          ],
+          ": coming soon."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Health",
+            "https://radoradoarts.substack.com/p/health"
+          ],
+          ": mind, body, and faith, including my Mind and Body of Christ projects."
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          [
+            "Links",
+            "https://radoradoarts.substack.com/p/links"
+          ],
+          ": everything, all in one list."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Some of these pages are still filling up. That’s fine. A headquarters doesn’t have to be finished to be home."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "If you’d like to follow along as new things show up, subscribe. It’s free, and I’ll let you know when there’s something new to see."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          [
+            "Join the discussion on Substack ↗",
+            "https://radoradoarts.substack.com/p/start-here-welcome-to-radorado/comments"
+          ]
+        ]
+      }
+    ],
+    "subtitle": "The permanent headquarters for everything I make.",
+    "byline": "Matthew J. Alvarado · December 11, 2026"
+  },
+  "about": {
+    "path": "/about",
+    "title": "About Matthew",
+    "blocks": [
+      {
+        "type": "figure",
+        "img": "about0",
+        "alt": "Stained glass of Saint James and Saint John",
+        "caption": "Photo by Matthew J. Alvarado, via Flickr",
+        "links": [
+          [
+            "Flickr",
+            "https://www.flickr.com/photos/matthewalvaradophotography/14990722813/"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Welcome to RadoRado, the home for everything I make."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "I’m Matthew J. Alvarado, a Catholic father, an author, and a builder. I write stories from Catholic lore, essays on faith, culture, and America, and I build apps and tools with AI because I believe technology, used well, can serve what is good, true, and beautiful."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Here you’ll find:"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Writing",
+          ": stories and essays from my Substacks, Catholic Lore, The Great American Novelty, and The American Catholic"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Books",
+          ": Holy Chills, The Catholic Christmas Book, The Phantom World (Annotated), and My Catholic Journal"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Apps",
+          ": the web and iOS apps I build"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Videos",
+          ": narrated saint stories, shorts, and reels"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Shirts & Merch",
+          ": Catholic shirts and gifts"
+        ]
+      },
+      {
+        "type": "li",
+        "parts": [
+          "Photography, Music, and Health",
+          ": more of what I make, as it comes"
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Pull up a chair. New things land here as I make them."
+        ]
+      },
+      {
+        "type": "p",
+        "parts": [
+          "Matthew"
+        ]
+      },
+      {
+        "type": "preview",
+        "img": "socials1",
+        "title": "Matthew J. Alvarado on Substack",
+        "text": "Author of Holy Chills. I write eerie tales from Catholic lore (saints, legends & miracles after dark) at Catholic Lore. New story every week.",
+        "url": "https://substack.com/@catholiclore"
+      }
+    ]
+  },
+  "archive": {
+    "title": "Archive",
+    "path": "/archive",
+    "blocks": [
+      {
+        "type": "preview",
+        "img": "art0",
+        "url": "https://radoradoarts.substack.com/p/start-here-welcome-to-radorado",
+        "title": "Start Here: Welcome to RadoRado",
+        "text": "December 11, 2026 · The permanent headquarters for everything I make."
+      }
+    ]
+  },
+  "recommendations": {
+    "title": "Recommendations",
+    "path": "/recommendations",
+    "blocks": [
+      {
+        "type": "p",
+        "parts": [
+          "Publications Matthew J. Alvarado reads and thinks you should too."
+        ]
+      },
+      {
+        "type": "recommendation",
+        "title": "Catholic Lore",
+        "text": "Stories and traditions from Advent to Candlemas, plus eerie saint tales all year. A new story every week, free. “Free weekly saints' legends, miracles, and old traditions, told in the dark where the light always wins. By me, Matthew J. Alvarado.” — Matthew J. Alvarado",
+        "url": "https://catholiclore.substack.com",
+        "img": "books8"
+      },
+      {
+        "type": "recommendation",
+        "title": "Austin Kleon",
+        "text": "Weekly art, writing, and creative inspiration from the author of Steal Like an Artist and other bestsellers.",
+        "url": "https://austinkleon.substack.com"
+      },
+      {
+        "type": "recommendation",
+        "title": "The Great American Novelty",
+        "text": "Currently writing the Great American Novel, I share studies on grace, culture, and growing up and in America through a Catholic worldview. “Essays on grace, culture, and growing up in America through a Catholic worldview.” — Matthew J. Alvarado",
+        "url": "https://greatamericannovelty.substack.com",
+        "img": "socials1"
+      },
+      {
+        "type": "recommendation",
+        "title": "The American Catholic",
+        "text": "Sharing the experience of being Catholic in America through the lens of testimony, fatherhood, politics, conspiracy theories, culture, theology and more.  “More writing from me at The American Catholic.” — Matthew J. Alvarado",
+        "url": "https://theamerican.substack.com",
+        "img": "socials4"
+      }
+    ]
+  }
+}
