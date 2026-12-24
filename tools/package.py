@@ -52,7 +52,7 @@ out=Path('releases')
 out.mkdir(exist_ok=True)
 archive=out/(stem+'.zip')
 manifest=out/(stem+'.manifest.json')
-names='tools/credential-gate.cjs package.json package-lock.json catalog.js views.js icons.js server.js tools/validate.js tools/site.test.js tools/package.py content/pages.json content/work.json content/destinations.json public/app.js public/discovery.js public/style.css public/mark.svg public/grain.png'.split()
+names='tools/credential-gate.cjs tools/host-build.js package.json package-lock.json catalog.js views.js icons.js server.js tools/validate.js tools/site.test.js tools/package.py content/pages.json content/work.json content/destinations.json public/app.js public/discovery.js public/style.css public/mark.svg public/grain.png'.split()
 for directory,pattern in [('media',r'[a-z0-9_-]+\.webp'),('fonts',r'(anton|caveat|dmsans)(-LICENSE\.txt|\.woff2)')]:
     for path in (Path('public')/directory).iterdir():
         check(re.fullmatch(pattern,path.name),'Unexpected asset '+str(path))

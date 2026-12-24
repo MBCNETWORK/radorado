@@ -29,7 +29,7 @@ npm run build
 npm test
 ```
 
-`npm run build` validates catalog data, page links, and source URLs. `npm test` runs the site tests.
+`npm run build` validates catalog data, page links, and source URLs. It checks the site files in a cleaned environment so a host such as GoDaddy can run the build. `npm test` runs the site tests.
 
 ## Package for GoDaddy Node.js Hosting
 
@@ -37,7 +37,7 @@ npm test
 npm run package:godaddy
 ```
 
-That command validates the project, runs tests, and writes an upload zip. Connect this repository to GoDaddy Node.js Hosting, or upload the packaged zip.
+That command validates the project, runs tests, and writes an upload zip. Upload that zip to GoDaddy Node.js Hosting. A GitHub connection has to be created in the Node.js Hosting page before GoDaddy can import from the repository.
 
 ## Project layout
 
