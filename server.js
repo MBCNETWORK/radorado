@@ -23,37 +23,34 @@ export function createSite(){
   res.setHeader('X-Content-Type-Options','nosniff')
   res.setHeader('X-Robots-Tag','noindex, nofollow')
   res.setHeader('Referrer-Policy','strict-origin-when-cross-origin')
-  res.setHeader('Content-Security-Policy',"default-src 'self'; img-src 'self' data:; base-uri 'none'; frame-ancestors 'none'")
-  const url=new URL(req.url,'http://local')
-  const path=url.pathname
-  if(path==='/surprise'){
-   const list=works.filter(w=>w.img)
-   const pick=list[randomInt(list.length)]
-   res.writeHead(302,{Location:pathFor(pick)})
-   return res.end()
+  res.setHeader('Content-Security-Policy',"default-src 'self'; img-src 'self' data:; base-uri 'none'; frame-ancestors 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com https://www.tiktok.com; form-action 'none'")
+  res.setHeader('Permissions-Policy','camera=(), microphone=(), geolocation=()')
+  res.setHeader('Cache-Control','no-cache')
+  if(!['GET','HEAD'].includes(req.method))return res.writeHead(405,{Allow:'GET, HEAD'}).end()
+  const path=req.url.split('?')[0].replace(/\/$/,'')||'/'
+  if(path==='/surprise')return res.writeHead(302,{'Cache-Control':'no-store',Location:pathFor(works[randomInt(works.length)])}).end()
+  if(api.has(path))return res.writeHead(200,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'}).end(JSON.stringify(api.get(path)))
+  if(assets.has(path)){
+    const {file,size,etag}=assets.get(path)
+    res.setHeader('ETag',etag)
+    if(path.startsWith('/media/')||path.startsWith('/fonts/')) res.setHeader('Cache-Control','private, max-age=86400')
+    if(req.headers['if-none-match']===etag)return res.writeHead(304).end()
+    res.writeHead(200,{'Content-Type':types[extname(path)],'Content-Length':size})
+    if(req.method==='HEAD')return res.end()
+    return createReadStream(file).on('error',()=>res.destroy()).pipe(res)
   }
-  if(api.has(path)){
-   res.writeHead(200,{'Content-Type':'application/json'})
-   return res.end(JSON.stringify(api.get(path)))
-  }
-  if(pages.has(path)){
-   res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'})
-   return res.end(pages.get(path))
-  }
-  const asset=assets.get(path)
-  if(asset){
-   if(req.headers['if-none-match']===asset.etag){
-    res.writeHead(304)
-    return res.end()
-   }
-   res.writeHead(200,{'Content-Type':types[extname(path)],'ETag':asset.etag,'Cache-Control':'public, max-age=31536000'})
-   return createReadStream(asset.file).pipe(res)
-  }
-  res.writeHead(404,{'Content-Type':'text/html; charset=utf-8'})
-  res.end(layout('Not found','<h1>Not found</h1><p>That page does not exist.</p>'))
+  res.writeHead(pages.has(path)?200:404,{'Content-Type':'text/html; charset=utf-8'})
+  res.end(pages.get(path)??layout('Page missing','<section class="missing"><h1>Page missing</h1><a class="btn primary" href="/">Back to RadoRado</a></section>'))
  })
 }
-const port=Number(process.env.PORT||3000)
-if(!Number.isInteger(port)||port<1||port>65535)throw Error('Invalid PORT')
-const host=process.env.HOST||(process.env.PORT?'0.0.0.0':'127.0.0.1')
-createSite().listen(port,host,()=>console.log('RadoRado '+version+' listening on '+host+':'+port))
+if(process.argv[1]===fileURLToPath(import.meta.url)){
+ // Keep the same file checks for hosts that start the entry directly.
+ execFileSync(process.execPath,['tools/credential-gate.cjs','check'],{
+  cwd:fileURLToPath(new URL('.',import.meta.url)),timeout:30000,
+  env:{PATH:process.env.PATH},stdio:'ignore'
+ })
+ const port=Number(process.env.PORT||3000)
+ if(!Number.isInteger(port)||port<1||port>65535)throw Error('Invalid PORT')
+ const host=process.env.HOST||(process.env.PORT?'0.0.0.0':'127.0.0.1')
+ createSite().listen(port,host,()=>console.log('RadoRado '+version+' listening on '+host+':'+port))
+}
