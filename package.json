@@ -1,0 +1,22 @@
+{
+  "name": "radorado",
+  "version": "0.5.0",
+  "author": "The Geeky Nerd",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "build": "node tools/validate.js",
+    "test": "node --test tools/site.test.js",
+    "version:current": "node -p \"require('./package.json').version\"",
+    "release:patch": "npm version patch --no-git-tag-version",
+    "release:minor": "npm version minor --no-git-tag-version",
+    "release:major": "npm version major --no-git-tag-version",
+    "package:godaddy": "npm run build && npm test && python3 tools/package.py",
+    "prestart": "node tools/credential-gate.cjs check"
+  }
+}
